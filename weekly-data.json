@@ -3361,9 +3361,9 @@
               ]
             },
             {
-              "inventory_listing_id": "housing_20261110_20261116_ec3c41d987b3cb",
-              "total_building_ping": 90.27,
-              "floor": "1/27樓",
+              "inventory_listing_id": "housing_20261110_20261116_2bac36a893da0f",
+              "total_building_ping": null,
+              "floor": null,
               "layout": null,
               "source_links": [
                 {
@@ -3420,15 +3420,7 @@
                   "layout": "--房--廳--衛",
                   "use_label": null,
                   "final_verified_at": "2026-11-16T17:20:01.979221+00:00"
-                }
-              ]
-            },
-            {
-              "inventory_listing_id": "housing_20261110_20261116_a39e904728e274",
-              "total_building_ping": 90.3,
-              "floor": "1/27樓",
-              "layout": "開放格局",
-              "source_links": [
+                },
                 {
                   "url": "https://buy.houseprice.tw/house/33712396_673420/",
                   "platform": "5168",
@@ -3439,15 +3431,7 @@
                   "layout": "開放格局",
                   "use_label": null,
                   "final_verified_at": "2026-11-16T17:20:10.024127+00:00"
-                }
-              ]
-            },
-            {
-              "inventory_listing_id": "housing_20261110_20261116_f36e8c118ca8a0",
-              "total_building_ping": 90.27,
-              "floor": "1-2/27樓",
-              "layout": "1廳1衛",
-              "source_links": [
+                },
                 {
                   "url": "https://www.sinyi.com.tw/buy/house/6869QB",
                   "platform": "信義房屋",
@@ -4019,10 +4003,10 @@
               ]
             },
             {
-              "inventory_listing_id": "housing_20261110_20261116_0fb806fc74743b",
+              "inventory_listing_id": "housing_20261110_20261116_32f79bc2054379",
               "total_building_ping": 60.16,
-              "floor": "17~18/28樓",
-              "layout": "4房(室)2廳3衛",
+              "floor": null,
+              "layout": null,
               "source_links": [
                 {
                   "url": "https://buy.yungching.com.tw/house/7276637",
@@ -4034,15 +4018,7 @@
                   "layout": "4房(室)2廳3衛",
                   "use_label": "住家用",
                   "final_verified_at": "2026-11-16T17:10:40.424785+00:00"
-                }
-              ]
-            },
-            {
-              "inventory_listing_id": "housing_20261110_20261116_4183bff84b7332",
-              "total_building_ping": 60.16,
-              "floor": "17-18/28樓",
-              "layout": "3房2廳3衛",
-              "source_links": [
+                },
                 {
                   "url": "https://buy.houseprice.tw/house/35451397_1816716/",
                   "platform": "5168",
@@ -4788,7 +4764,7 @@
               ]
             },
             {
-              "inventory_listing_id": "housing_20261110_20261116_fdec2ce15d22e0",
+              "inventory_listing_id": "housing_20261110_20261116_894a07f5f0a019",
               "total_building_ping": 50.58,
               "floor": "10/13樓",
               "layout": null,
@@ -4803,6 +4779,17 @@
                   "layout": "4房(室)2廳2衛",
                   "use_label": "集合住宅",
                   "final_verified_at": "2026-11-16T17:12:05.711219+00:00"
+                },
+                {
+                  "url": "https://buy.yungching.com.tw/house/7360540",
+                  "platform": "永慶",
+                  "title": "富來新苑｜近王爺壟-裝潢大3+1房｜高樓層視野戶",
+                  "price_wan": 1588.0,
+                  "total_building_ping": 50.58,
+                  "floor": "10/13樓",
+                  "layout": "3房(室)2廳2衛",
+                  "use_label": "集合住宅",
+                  "final_verified_at": "2026-11-16T17:12:06.917942+00:00"
                 },
                 {
                   "url": "https://buy.yungching.com.tw/house/7475816",
@@ -4869,25 +4856,6 @@
                   "layout": "4房2廳2衛",
                   "use_label": null,
                   "final_verified_at": "2026-11-16T17:21:37.823047+00:00"
-                }
-              ]
-            },
-            {
-              "inventory_listing_id": "housing_20261110_20261116_ba54d638c52094",
-              "total_building_ping": 50.58,
-              "floor": "10/13樓",
-              "layout": "3房(室)2廳2衛",
-              "source_links": [
-                {
-                  "url": "https://buy.yungching.com.tw/house/7360540",
-                  "platform": "永慶",
-                  "title": "富來新苑｜近王爺壟-裝潢大3+1房｜高樓層視野戶",
-                  "price_wan": 1588.0,
-                  "total_building_ping": 50.58,
-                  "floor": "10/13樓",
-                  "layout": "3房(室)2廳2衛",
-                  "use_label": "集合住宅",
-                  "final_verified_at": "2026-11-16T17:12:06.917942+00:00"
                 }
               ]
             }
@@ -5651,7 +5619,7 @@
           ],
           "listings": [
             {
-              "inventory_listing_id": "housing_20261110_20261116_e69f04fde03f0b",
+              "inventory_listing_id": "housing_20261110_20261116_5c4e5e36352e56",
               "total_building_ping": 55.12,
               "floor": "9/24樓",
               "layout": null,
@@ -5710,6 +5678,17 @@
                   "layout": "3房(室)2廳2衛",
                   "use_label": "住家用",
                   "final_verified_at": "2026-11-16T17:13:08.609495+00:00"
+                },
+                {
+                  "url": "https://buy.yungching.com.tw/house/7390833",
+                  "platform": "永慶",
+                  "title": "竹北高鐵特區宏觀大器3改2房採光視野雙平車",
+                  "price_wan": 2550.0,
+                  "total_building_ping": 55.12,
+                  "floor": "9/24樓",
+                  "layout": "2房(室)2廳2衛",
+                  "use_label": "住家用",
+                  "final_verified_at": "2026-11-16T17:13:10.819547+00:00"
                 },
                 {
                   "url": "https://buy.yungching.com.tw/house/7547979",
@@ -5811,6 +5790,17 @@
                   "final_verified_at": "2026-11-16T17:22:33.995045+00:00"
                 },
                 {
+                  "url": "https://buy.houseprice.tw/house/37680470_2066064/",
+                  "platform": "5168",
+                  "title": "高鐵｜宏觀大器｜三改二+雙平車",
+                  "price_wan": 2550.0,
+                  "total_building_ping": 55.12,
+                  "floor": "9/24樓",
+                  "layout": "2房2廳2衛",
+                  "use_label": null,
+                  "final_verified_at": "2026-11-16T17:22:40.367006+00:00"
+                },
+                {
                   "url": "https://buy.houseprice.tw/house/38631354_1859759/",
                   "platform": "5168",
                   "title": "【宏觀大器】近高鐵站、康乃爾學院3房2衛+雙平車",
@@ -5820,6 +5810,17 @@
                   "layout": "3房2廳2衛",
                   "use_label": null,
                   "final_verified_at": "2026-11-16T17:22:40.467021+00:00"
+                },
+                {
+                  "url": "https://buy.houseprice.tw/house/37905178_2190716/",
+                  "platform": "5168",
+                  "title": "高鐵｜宏觀大器｜三改二+雙平車",
+                  "price_wan": 2550.0,
+                  "total_building_ping": 55.12,
+                  "floor": "9/24樓",
+                  "layout": "2房2廳2衛",
+                  "use_label": null,
+                  "final_verified_at": "2026-11-16T17:22:46.959183+00:00"
                 },
                 {
                   "url": "https://buy.houseprice.tw/house/37503909_2135936/",
@@ -5842,47 +5843,6 @@
                   "layout": "3房2廳2衛",
                   "use_label": "住家用",
                   "final_verified_at": "2026-11-16T17:28:48.485Z"
-                }
-              ]
-            },
-            {
-              "inventory_listing_id": "housing_20261110_20261116_ddafe7e5b2b660",
-              "total_building_ping": 55.12,
-              "floor": "9/24樓",
-              "layout": null,
-              "source_links": [
-                {
-                  "url": "https://buy.yungching.com.tw/house/7390833",
-                  "platform": "永慶",
-                  "title": "竹北高鐵特區宏觀大器3改2房採光視野雙平車",
-                  "price_wan": 2550.0,
-                  "total_building_ping": 55.12,
-                  "floor": "9/24樓",
-                  "layout": "2房(室)2廳2衛",
-                  "use_label": "住家用",
-                  "final_verified_at": "2026-11-16T17:13:10.819547+00:00"
-                },
-                {
-                  "url": "https://buy.houseprice.tw/house/37680470_2066064/",
-                  "platform": "5168",
-                  "title": "高鐵｜宏觀大器｜三改二+雙平車",
-                  "price_wan": 2550.0,
-                  "total_building_ping": 55.12,
-                  "floor": "9/24樓",
-                  "layout": "2房2廳2衛",
-                  "use_label": null,
-                  "final_verified_at": "2026-11-16T17:22:40.367006+00:00"
-                },
-                {
-                  "url": "https://buy.houseprice.tw/house/37905178_2190716/",
-                  "platform": "5168",
-                  "title": "高鐵｜宏觀大器｜三改二+雙平車",
-                  "price_wan": 2550.0,
-                  "total_building_ping": 55.12,
-                  "floor": "9/24樓",
-                  "layout": "2房2廳2衛",
-                  "use_label": null,
-                  "final_verified_at": "2026-11-16T17:22:46.959183+00:00"
                 }
               ]
             },
@@ -6219,7 +6179,7 @@
               ]
             },
             {
-              "inventory_listing_id": "housing_20261110_20261116_ebe1ce2bbd0409",
+              "inventory_listing_id": "housing_20261110_20261116_2207e5c15b612a",
               "total_building_ping": 31.17,
               "floor": "11/11樓",
               "layout": null,
@@ -6245,15 +6205,7 @@
                   "layout": "3房2廳2衛",
                   "use_label": null,
                   "final_verified_at": "2026-11-16T17:22:54.164530+00:00"
-                }
-              ]
-            },
-            {
-              "inventory_listing_id": "housing_20261110_20261116_8285bf1e814217",
-              "total_building_ping": 31.17,
-              "floor": "11/11樓",
-              "layout": "1房2廳1衛",
-              "source_links": [
+                },
                 {
                   "url": "https://www.sinyi.com.tw/buy/house/2661NZ",
                   "platform": "信義房屋",
@@ -6268,10 +6220,10 @@
               ]
             },
             {
-              "inventory_listing_id": "housing_20261110_20261116_fd1b74d2ddfe89",
+              "inventory_listing_id": "housing_20261110_20261116_ddb557fb725477",
               "total_building_ping": 78.06,
-              "floor": "1~2/11樓",
-              "layout": "--房(室)--廳3衛",
+              "floor": null,
+              "layout": null,
               "source_links": [
                 {
                   "url": "https://buy.yungching.com.tw/house/7433058",
@@ -6283,15 +6235,7 @@
                   "layout": "--房(室)--廳3衛",
                   "use_label": "店鋪辦公室",
                   "final_verified_at": "2026-11-16T17:13:40.531066+00:00"
-                }
-              ]
-            },
-            {
-              "inventory_listing_id": "housing_20261110_20261116_205b63d755be8d",
-              "total_building_ping": 78.06,
-              "floor": "1/11樓",
-              "layout": "--房3廳3衛",
-              "source_links": [
+                },
                 {
                   "url": "https://buy.houseprice.tw/house/37695397_1216743/",
                   "platform": "5168",
@@ -8237,8 +8181,8 @@
               ]
             },
             {
-              "inventory_listing_id": "housing_20261110_20261116_d0fcb1933b8f91",
-              "total_building_ping": 34.8,
+              "inventory_listing_id": "housing_20261110_20261116_f0c3364583807a",
+              "total_building_ping": null,
               "floor": "3/14樓",
               "layout": null,
               "source_links": [
@@ -8309,85 +8253,6 @@
                   "final_verified_at": "2026-11-16T17:16:04.482664+00:00"
                 },
                 {
-                  "url": "https://buy.houseprice.tw/house/39398989_990220/",
-                  "platform": "5168",
-                  "title": "平轉急售【星都滙滴】住宅採光兩房+柱邊平車",
-                  "price_wan": 1428.0,
-                  "total_building_ping": 34.8,
-                  "floor": "3/14樓",
-                  "layout": "2房2廳1衛",
-                  "use_label": null,
-                  "final_verified_at": "2026-11-16T17:26:24.226849+00:00"
-                },
-                {
-                  "url": "https://buy.houseprice.tw/house/39298548_2706088/",
-                  "platform": "5168",
-                  "title": "近竹科星都滙D區近平轉採光兩房+柱邊平車",
-                  "price_wan": 1428.0,
-                  "total_building_ping": 34.8,
-                  "floor": "3/14樓",
-                  "layout": "2房2廳1衛",
-                  "use_label": null,
-                  "final_verified_at": "2026-11-16T17:26:45.662830+00:00"
-                },
-                {
-                  "url": "https://buy.houseprice.tw/house/39317952_313247/",
-                  "platform": "5168",
-                  "title": "近竹科星都滙D區近平轉採光兩房+柱邊平車",
-                  "price_wan": 1428.0,
-                  "total_building_ping": 34.8,
-                  "floor": "3/14樓",
-                  "layout": "2房2廳1衛",
-                  "use_label": null,
-                  "final_verified_at": "2026-11-16T17:27:11.363250+00:00"
-                }
-              ]
-            },
-            {
-              "inventory_listing_id": "housing_20261110_20261116_d3946729dce31f",
-              "total_building_ping": 34.8,
-              "floor": "3/14樓",
-              "layout": "2房(室)2廳1衛",
-              "source_links": [
-                {
-                  "url": "https://buy.yungching.com.tw/house/7566955",
-                  "platform": "永慶",
-                  "title": "賠售｜星都匯D區｜全新兩房平車｜首購首選",
-                  "price_wan": 1428.0,
-                  "total_building_ping": 34.8,
-                  "floor": "3/14樓",
-                  "layout": "2房(室)2廳1衛",
-                  "use_label": "集合住宅",
-                  "final_verified_at": "2026-11-16T17:16:03.578398+00:00"
-                }
-              ]
-            },
-            {
-              "inventory_listing_id": "housing_20261110_20261116_1938fa28238dd7",
-              "total_building_ping": 34.74,
-              "floor": "3/14樓",
-              "layout": "2房2廳1衛",
-              "source_links": [
-                {
-                  "url": "https://buy.houseprice.tw/house/38913141_2187779/",
-                  "platform": "5168",
-                  "title": "星都匯D區｜寧靜採光美裝兩房平車｜近竹科交通便利",
-                  "price_wan": 1450.0,
-                  "total_building_ping": 34.74,
-                  "floor": "3/14樓",
-                  "layout": "2房2廳1衛",
-                  "use_label": null,
-                  "final_verified_at": "2026-11-16T17:26:38.415081+00:00"
-                }
-              ]
-            },
-            {
-              "inventory_listing_id": "housing_20261110_20261116_4f75484f32ba12",
-              "total_building_ping": 34.77,
-              "floor": "3/14樓",
-              "layout": null,
-              "source_links": [
-                {
                   "url": "https://buy.yungching.com.tw/house/7592541",
                   "platform": "永慶",
                   "title": "住宅朝南【星都匯/滙D區】全新2房+平車",
@@ -8421,6 +8286,50 @@
                   "final_verified_at": "2026-11-16T17:26:24.097361+00:00"
                 },
                 {
+                  "url": "https://buy.houseprice.tw/house/39398989_990220/",
+                  "platform": "5168",
+                  "title": "平轉急售【星都滙滴】住宅採光兩房+柱邊平車",
+                  "price_wan": 1428.0,
+                  "total_building_ping": 34.8,
+                  "floor": "3/14樓",
+                  "layout": "2房2廳1衛",
+                  "use_label": null,
+                  "final_verified_at": "2026-11-16T17:26:24.226849+00:00"
+                },
+                {
+                  "url": "https://buy.houseprice.tw/house/38913141_2187779/",
+                  "platform": "5168",
+                  "title": "星都匯D區｜寧靜採光美裝兩房平車｜近竹科交通便利",
+                  "price_wan": 1450.0,
+                  "total_building_ping": 34.74,
+                  "floor": "3/14樓",
+                  "layout": "2房2廳1衛",
+                  "use_label": null,
+                  "final_verified_at": "2026-11-16T17:26:38.415081+00:00"
+                },
+                {
+                  "url": "https://buy.houseprice.tw/house/39298548_2706088/",
+                  "platform": "5168",
+                  "title": "近竹科星都滙D區近平轉採光兩房+柱邊平車",
+                  "price_wan": 1428.0,
+                  "total_building_ping": 34.8,
+                  "floor": "3/14樓",
+                  "layout": "2房2廳1衛",
+                  "use_label": null,
+                  "final_verified_at": "2026-11-16T17:26:45.662830+00:00"
+                },
+                {
+                  "url": "https://buy.houseprice.tw/house/39317952_313247/",
+                  "platform": "5168",
+                  "title": "近竹科星都滙D區近平轉採光兩房+柱邊平車",
+                  "price_wan": 1428.0,
+                  "total_building_ping": 34.8,
+                  "floor": "3/14樓",
+                  "layout": "2房2廳1衛",
+                  "use_label": null,
+                  "final_verified_at": "2026-11-16T17:27:11.363250+00:00"
+                },
+                {
                   "url": "https://buy.houseprice.tw/house/39330085_2180651/",
                   "platform": "5168",
                   "title": "星都匯朝南面中庭花園2房+平車",
@@ -8441,6 +8350,25 @@
                   "layout": "2房2廳1衛",
                   "use_label": null,
                   "final_verified_at": "2026-11-16T17:27:20.035038+00:00"
+                }
+              ]
+            },
+            {
+              "inventory_listing_id": "housing_20261110_20261116_d3946729dce31f",
+              "total_building_ping": 34.8,
+              "floor": "3/14樓",
+              "layout": "2房(室)2廳1衛",
+              "source_links": [
+                {
+                  "url": "https://buy.yungching.com.tw/house/7566955",
+                  "platform": "永慶",
+                  "title": "賠售｜星都匯D區｜全新兩房平車｜首購首選",
+                  "price_wan": 1428.0,
+                  "total_building_ping": 34.8,
+                  "floor": "3/14樓",
+                  "layout": "2房(室)2廳1衛",
+                  "use_label": "集合住宅",
+                  "final_verified_at": "2026-11-16T17:16:03.578398+00:00"
                 }
               ]
             },
@@ -8587,11 +8515,22 @@
               ]
             },
             {
-              "inventory_listing_id": "housing_20261110_20261116_df91354bad29df",
-              "total_building_ping": 34.79,
+              "inventory_listing_id": "housing_20261110_20261116_9598ce0b17e4e3",
+              "total_building_ping": null,
               "floor": "13/14樓",
-              "layout": "2房2廳1衛",
+              "layout": null,
               "source_links": [
+                {
+                  "url": "https://buy.yungching.com.tw/house/7556776",
+                  "platform": "永慶",
+                  "title": "【星都滙D區1N】次頂樓二房B1平車-星都匯住宅",
+                  "price_wan": 1588.0,
+                  "total_building_ping": 34.74,
+                  "floor": "13/14樓",
+                  "layout": "2房(室)2廳1衛",
+                  "use_label": "集合住宅",
+                  "final_verified_at": "2026-11-16T17:16:28.632046+00:00"
+                },
                 {
                   "url": "https://buy.houseprice.tw/house/39199273_322234/",
                   "platform": "5168",
@@ -8655,29 +8594,10 @@
               ]
             },
             {
-              "inventory_listing_id": "housing_20261110_20261116_a3555d8709ada2",
-              "total_building_ping": 34.74,
+              "inventory_listing_id": "housing_20261110_20261116_ccfda307801ce8",
+              "total_building_ping": null,
               "floor": "13/14樓",
-              "layout": "2房(室)2廳1衛",
-              "source_links": [
-                {
-                  "url": "https://buy.yungching.com.tw/house/7556776",
-                  "platform": "永慶",
-                  "title": "【星都滙D區1N】次頂樓二房B1平車-星都匯住宅",
-                  "price_wan": 1588.0,
-                  "total_building_ping": 34.74,
-                  "floor": "13/14樓",
-                  "layout": "2房(室)2廳1衛",
-                  "use_label": "集合住宅",
-                  "final_verified_at": "2026-11-16T17:16:28.632046+00:00"
-                }
-              ]
-            },
-            {
-              "inventory_listing_id": "housing_20261110_20261116_5038d4612c155c",
-              "total_building_ping": 35.28,
-              "floor": "13/14樓",
-              "layout": "--房(室)--廳--衛",
+              "layout": null,
               "source_links": [
                 {
                   "url": "https://buy.yungching.com.tw/house/7575293",
@@ -8689,15 +8609,7 @@
                   "layout": "--房(室)--廳--衛",
                   "use_label": "集合住宅",
                   "final_verified_at": "2026-11-16T17:16:34.059460+00:00"
-                }
-              ]
-            },
-            {
-              "inventory_listing_id": "housing_20261110_20261116_dc2b595ebfbe51",
-              "total_building_ping": null,
-              "floor": "13/14樓",
-              "layout": null,
-              "source_links": [
+                },
                 {
                   "url": "https://buy.yungching.com.tw/house/7572315",
                   "platform": "永慶",
@@ -9094,10 +9006,10 @@
               ]
             },
             {
-              "inventory_listing_id": "housing_20261110_20261116_689a91a9754567",
+              "inventory_listing_id": "housing_20261110_20261116_456af6262efb1f",
               "total_building_ping": 47.75,
               "floor": "14/14樓",
-              "layout": "3房(室)2廳2衛",
+              "layout": null,
               "source_links": [
                 {
                   "url": "https://buy.yungching.com.tw/house/7048048",
@@ -9175,6 +9087,17 @@
                   "layout": "3房(室)2廳2衛",
                   "use_label": "辦公室",
                   "final_verified_at": "2026-11-16T17:17:55.612558+00:00"
+                },
+                {
+                  "url": "https://buy.houseprice.tw/house/39155746_281391/",
+                  "platform": "5168",
+                  "title": "星都滙3J棟3室平車～勇氣小姐！",
+                  "price_wan": 1798.0,
+                  "total_building_ping": 47.75,
+                  "floor": "14/14樓",
+                  "layout": "--房--廳2衛",
+                  "use_label": null,
+                  "final_verified_at": "2026-11-16T17:26:31.494902+00:00"
                 }
               ]
             },
@@ -9216,25 +9139,6 @@
                   "layout": "3房(室)2廳2衛",
                   "use_label": "辦公室",
                   "final_verified_at": "2026-11-16T17:17:55.715929+00:00"
-                }
-              ]
-            },
-            {
-              "inventory_listing_id": "housing_20261110_20261116_846b2c0e300e9e",
-              "total_building_ping": 47.75,
-              "floor": "14/14樓",
-              "layout": "--房--廳2衛",
-              "source_links": [
-                {
-                  "url": "https://buy.houseprice.tw/house/39155746_281391/",
-                  "platform": "5168",
-                  "title": "星都滙3J棟3室平車～勇氣小姐！",
-                  "price_wan": 1798.0,
-                  "total_building_ping": 47.75,
-                  "floor": "14/14樓",
-                  "layout": "--房--廳2衛",
-                  "use_label": null,
-                  "final_verified_at": "2026-11-16T17:26:31.494902+00:00"
                 }
               ]
             },
@@ -10756,10 +10660,10 @@
           ],
           "listings": [
             {
-              "inventory_listing_id": "housing_20261110_20261116_0116e27a81a3db",
+              "inventory_listing_id": "housing_20261110_20261116_1716bc95ff6bb8",
               "total_building_ping": 22.96,
               "floor": "5/5樓",
-              "layout": "4房(室)1廳2衛",
+              "layout": null,
               "source_links": [
                 {
                   "url": "https://buy.yungching.com.tw/house/7189842",
@@ -10771,15 +10675,7 @@
                   "layout": "4房(室)1廳2衛",
                   "use_label": "住家用",
                   "final_verified_at": "2026-11-16T17:18:57.059115+00:00"
-                }
-              ]
-            },
-            {
-              "inventory_listing_id": "housing_20261110_20261116_b480a7b69e614c",
-              "total_building_ping": 22.96,
-              "floor": "5/5樓",
-              "layout": "5房(室)--廳2衛",
-              "source_links": [
+                },
                 {
                   "url": "https://buy.yungching.com.tw/house/7459771",
                   "platform": "永慶",
@@ -10813,10 +10709,10 @@
               ]
             },
             {
-              "inventory_listing_id": "housing_20261110_20261116_da34d0e0cd4953",
+              "inventory_listing_id": "housing_20261110_20261116_71b1e421ce33a5",
               "total_building_ping": 22.96,
               "floor": "1/5樓",
-              "layout": "--房(室)--廳2衛",
+              "layout": null,
               "source_links": [
                 {
                   "url": "https://buy.yungching.com.tw/house/6273373",
@@ -10828,15 +10724,7 @@
                   "layout": "--房(室)--廳2衛",
                   "use_label": "住家用",
                   "final_verified_at": "2026-11-16T17:19:14.595791+00:00"
-                }
-              ]
-            },
-            {
-              "inventory_listing_id": "housing_20261110_20261116_be3948a1d4ed8f",
-              "total_building_ping": 22.96,
-              "floor": "1/5樓",
-              "layout": null,
-              "source_links": [
+                },
                 {
                   "url": "https://buy.yungching.com.tw/house/6274764",
                   "platform": "永慶",
@@ -12279,7 +12167,7 @@
         "CONFIRMED_TRANSACTION": 72,
         "directory_entries": 71,
         "unique_community_count": 51,
-        "verified_inventory_units": 262,
+        "verified_inventory_units": 248,
         "verified_source_urls": 710
       },
       "final_verified_at": "2026-11-16T17:40:43.204Z"
