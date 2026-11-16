@@ -2528,146 +2528,6 @@
           ],
           "listings": [
             {
-              "inventory_listing_id": "housing_20261110_20261116_6a5ecfcc6c2132",
-              "total_building_ping": 47.78,
-              "floor": "25/27樓",
-              "layout": null,
-              "source_links": [
-                {
-                  "url": "https://buy.yungching.com.tw/house/7572325",
-                  "platform": "永慶",
-                  "title": "【國賓大悅】高樓邊間景觀三房平車｜縣三核心",
-                  "price_wan": 2558.0,
-                  "total_building_ping": 47.78,
-                  "floor": "25/27樓",
-                  "layout": "3房(室)2廳2衛",
-                  "use_label": "住家用",
-                  "final_verified_at": "2026-11-16T17:09:44.548586+00:00"
-                },
-                {
-                  "url": "https://buy.yungching.com.tw/house/7537704",
-                  "platform": "永慶",
-                  "title": "國賓大悅｜高樓層＋雙衛浴＋平面車位",
-                  "price_wan": 2558.0,
-                  "total_building_ping": 47.78,
-                  "floor": "25/27樓",
-                  "layout": "3房(室)2廳2衛",
-                  "use_label": "住家用",
-                  "final_verified_at": "2026-11-16T17:09:45.115577+00:00"
-                },
-                {
-                  "url": "https://buy.yungching.com.tw/house/7442310",
-                  "platform": "永慶",
-                  "title": "首購.新婚｜竹北.縣三國賓大悅｜高樓邊間美三房",
-                  "price_wan": 2558.0,
-                  "total_building_ping": 47.78,
-                  "floor": "25/27樓",
-                  "layout": "3房(室)2廳2衛",
-                  "use_label": "住家用",
-                  "final_verified_at": "2026-11-16T17:09:52.087046+00:00"
-                },
-                {
-                  "url": "https://buy.yungching.com.tw/house/7530027",
-                  "platform": "永慶",
-                  "title": "縣三地標｜國賓大悅｜外棟視野無限｜三房柱邊平車",
-                  "price_wan": 2558.0,
-                  "total_building_ping": 47.78,
-                  "floor": "25/27樓",
-                  "layout": "3房(室)2廳2衛",
-                  "use_label": "住家用",
-                  "final_verified_at": "2026-11-16T17:09:52.110965+00:00"
-                },
-                {
-                  "url": "https://buy.yungching.com.tw/house/7445030",
-                  "platform": "永慶",
-                  "title": "縣三｜AI園區國賓大悅景觀戶三房平車",
-                  "price_wan": 2558.0,
-                  "total_building_ping": 47.78,
-                  "floor": "25/27樓",
-                  "layout": "3房(室)2廳2衛",
-                  "use_label": "住家用",
-                  "final_verified_at": "2026-11-16T17:09:52.463022+00:00"
-                },
-                {
-                  "url": "https://buy.yungching.com.tw/house/7570908",
-                  "platform": "永慶",
-                  "title": "縣三遠百【國賓大悅】3房視野戶平車",
-                  "price_wan": 2558.0,
-                  "total_building_ping": 47.78,
-                  "floor": "25/27樓",
-                  "layout": "3房(室)2廳2衛",
-                  "use_label": "住家用",
-                  "final_verified_at": "2026-11-16T17:09:54.261439+00:00"
-                },
-                {
-                  "url": "https://buy.yungching.com.tw/house/7452676",
-                  "platform": "永慶",
-                  "title": "近遠百【國賓大悅】邊間朝外視野三房+平車",
-                  "price_wan": 2558.0,
-                  "total_building_ping": 47.78,
-                  "floor": "25/27樓",
-                  "layout": "3房(室)2廳2衛",
-                  "use_label": "住家用",
-                  "final_verified_at": "2026-11-16T17:10:00.041147+00:00"
-                },
-                {
-                  "url": "https://buy.yungching.com.tw/house/7530797",
-                  "platform": "永慶",
-                  "title": "國賓大悅邊間三房景觀戶",
-                  "price_wan": 2658.0,
-                  "total_building_ping": 47.78,
-                  "floor": "25/27樓",
-                  "layout": "3房(室)2廳2衛",
-                  "use_label": "住家用",
-                  "final_verified_at": "2026-11-16T17:10:07.655096+00:00"
-                },
-                {
-                  "url": "https://buy.houseprice.tw/house/36924132_990220/",
-                  "platform": "5168",
-                  "title": "狠心賠售~竹北【國賓大悅】稀有三面採光景觀正三房",
-                  "price_wan": 2558.0,
-                  "total_building_ping": 47.78,
-                  "floor": "25/27樓",
-                  "layout": "3房2廳2衛",
-                  "use_label": null,
-                  "final_verified_at": "2026-11-16T17:19:23.751521+00:00"
-                },
-                {
-                  "url": "https://buy.houseprice.tw/house/38143251_1459909/",
-                  "platform": "5168",
-                  "title": "縣三｜AI園區國賓大悅景觀戶三房平車",
-                  "price_wan": 2658.0,
-                  "total_building_ping": 47.78,
-                  "floor": "25/27樓",
-                  "layout": "3房2廳2衛",
-                  "use_label": null,
-                  "final_verified_at": "2026-11-16T17:19:23.802331+00:00"
-                },
-                {
-                  "url": "https://buy.houseprice.tw/house/38364450_513788/",
-                  "platform": "5168",
-                  "title": "優質物件- 縣三遠百【國賓大悅】3房視野戶平車",
-                  "price_wan": 3.0,
-                  "total_building_ping": 47.78,
-                  "floor": "25/27樓",
-                  "layout": "3房2廳2衛",
-                  "use_label": null,
-                  "final_verified_at": "2026-11-16T17:20:02.014682+00:00"
-                },
-                {
-                  "url": "https://www.sinyi.com.tw/buy/house/9160WU",
-                  "platform": "信義房屋",
-                  "title": "國賓大悅｜外棟三房｜美屋",
-                  "price_wan": 2558.0,
-                  "total_building_ping": 47.78,
-                  "floor": "25/27樓",
-                  "layout": "3房2廳2衛",
-                  "use_label": "住家用",
-                  "final_verified_at": "2026-11-16T17:40:39.466Z"
-                }
-              ]
-            },
-            {
               "inventory_listing_id": "housing_20261110_20261116_ed1e793c369472",
               "total_building_ping": 9.018,
               "floor": "B2/27樓",
@@ -3207,6 +3067,146 @@
                   "layout": "3房2廳2衛",
                   "use_label": null,
                   "final_verified_at": "2026-11-16T17:20:09.989122+00:00"
+                }
+              ]
+            },
+            {
+              "inventory_listing_id": "housing_20261110_20261116_6a5ecfcc6c2132",
+              "total_building_ping": 47.78,
+              "floor": "25/27樓",
+              "layout": null,
+              "source_links": [
+                {
+                  "url": "https://buy.yungching.com.tw/house/7572325",
+                  "platform": "永慶",
+                  "title": "【國賓大悅】高樓邊間景觀三房平車｜縣三核心",
+                  "price_wan": 2558.0,
+                  "total_building_ping": 47.78,
+                  "floor": "25/27樓",
+                  "layout": "3房(室)2廳2衛",
+                  "use_label": "住家用",
+                  "final_verified_at": "2026-11-16T17:09:44.548586+00:00"
+                },
+                {
+                  "url": "https://buy.yungching.com.tw/house/7537704",
+                  "platform": "永慶",
+                  "title": "國賓大悅｜高樓層＋雙衛浴＋平面車位",
+                  "price_wan": 2558.0,
+                  "total_building_ping": 47.78,
+                  "floor": "25/27樓",
+                  "layout": "3房(室)2廳2衛",
+                  "use_label": "住家用",
+                  "final_verified_at": "2026-11-16T17:09:45.115577+00:00"
+                },
+                {
+                  "url": "https://buy.yungching.com.tw/house/7442310",
+                  "platform": "永慶",
+                  "title": "首購.新婚｜竹北.縣三國賓大悅｜高樓邊間美三房",
+                  "price_wan": 2558.0,
+                  "total_building_ping": 47.78,
+                  "floor": "25/27樓",
+                  "layout": "3房(室)2廳2衛",
+                  "use_label": "住家用",
+                  "final_verified_at": "2026-11-16T17:09:52.087046+00:00"
+                },
+                {
+                  "url": "https://buy.yungching.com.tw/house/7530027",
+                  "platform": "永慶",
+                  "title": "縣三地標｜國賓大悅｜外棟視野無限｜三房柱邊平車",
+                  "price_wan": 2558.0,
+                  "total_building_ping": 47.78,
+                  "floor": "25/27樓",
+                  "layout": "3房(室)2廳2衛",
+                  "use_label": "住家用",
+                  "final_verified_at": "2026-11-16T17:09:52.110965+00:00"
+                },
+                {
+                  "url": "https://buy.yungching.com.tw/house/7445030",
+                  "platform": "永慶",
+                  "title": "縣三｜AI園區國賓大悅景觀戶三房平車",
+                  "price_wan": 2558.0,
+                  "total_building_ping": 47.78,
+                  "floor": "25/27樓",
+                  "layout": "3房(室)2廳2衛",
+                  "use_label": "住家用",
+                  "final_verified_at": "2026-11-16T17:09:52.463022+00:00"
+                },
+                {
+                  "url": "https://buy.yungching.com.tw/house/7570908",
+                  "platform": "永慶",
+                  "title": "縣三遠百【國賓大悅】3房視野戶平車",
+                  "price_wan": 2558.0,
+                  "total_building_ping": 47.78,
+                  "floor": "25/27樓",
+                  "layout": "3房(室)2廳2衛",
+                  "use_label": "住家用",
+                  "final_verified_at": "2026-11-16T17:09:54.261439+00:00"
+                },
+                {
+                  "url": "https://buy.yungching.com.tw/house/7452676",
+                  "platform": "永慶",
+                  "title": "近遠百【國賓大悅】邊間朝外視野三房+平車",
+                  "price_wan": 2558.0,
+                  "total_building_ping": 47.78,
+                  "floor": "25/27樓",
+                  "layout": "3房(室)2廳2衛",
+                  "use_label": "住家用",
+                  "final_verified_at": "2026-11-16T17:10:00.041147+00:00"
+                },
+                {
+                  "url": "https://buy.yungching.com.tw/house/7530797",
+                  "platform": "永慶",
+                  "title": "國賓大悅邊間三房景觀戶",
+                  "price_wan": 2658.0,
+                  "total_building_ping": 47.78,
+                  "floor": "25/27樓",
+                  "layout": "3房(室)2廳2衛",
+                  "use_label": "住家用",
+                  "final_verified_at": "2026-11-16T17:10:07.655096+00:00"
+                },
+                {
+                  "url": "https://buy.houseprice.tw/house/36924132_990220/",
+                  "platform": "5168",
+                  "title": "狠心賠售~竹北【國賓大悅】稀有三面採光景觀正三房",
+                  "price_wan": 2558.0,
+                  "total_building_ping": 47.78,
+                  "floor": "25/27樓",
+                  "layout": "3房2廳2衛",
+                  "use_label": null,
+                  "final_verified_at": "2026-11-16T17:19:23.751521+00:00"
+                },
+                {
+                  "url": "https://buy.houseprice.tw/house/38143251_1459909/",
+                  "platform": "5168",
+                  "title": "縣三｜AI園區國賓大悅景觀戶三房平車",
+                  "price_wan": 2658.0,
+                  "total_building_ping": 47.78,
+                  "floor": "25/27樓",
+                  "layout": "3房2廳2衛",
+                  "use_label": null,
+                  "final_verified_at": "2026-11-16T17:19:23.802331+00:00"
+                },
+                {
+                  "url": "https://buy.houseprice.tw/house/38364450_513788/",
+                  "platform": "5168",
+                  "title": "優質物件- 縣三遠百【國賓大悅】3房視野戶平車",
+                  "price_wan": 2588.0,
+                  "total_building_ping": 47.78,
+                  "floor": "25/27樓",
+                  "layout": "3房2廳2衛",
+                  "use_label": null,
+                  "final_verified_at": "2026-11-16T17:20:02.014682+00:00"
+                },
+                {
+                  "url": "https://www.sinyi.com.tw/buy/house/9160WU",
+                  "platform": "信義房屋",
+                  "title": "國賓大悅｜外棟三房｜美屋",
+                  "price_wan": 2558.0,
+                  "total_building_ping": 47.78,
+                  "floor": "25/27樓",
+                  "layout": "3房2廳2衛",
+                  "use_label": "住家用",
+                  "final_verified_at": "2026-11-16T17:40:39.466Z"
                 }
               ]
             },
