@@ -57,7 +57,7 @@ function openDetail(panel,key,{route=true,scroll=true}={}){
  state.detail.querySelectorAll('.inventory-block').forEach(sortInventory);
  if(route)writeRoute(panel,key,true);
  const range=state.detail.querySelector('.directory-detail-range'),matched=entry.button?.dataset.transactionCount;
- if((cleanWeek(state.week)||state.week.inventory_status)&&range){range.hidden=!matched||Number(matched)===entry.transactions.length;
+ if(range){range.hidden=!matched||Number(matched)===entry.transactions.length;
  if(!range.hidden)range.textContent='本櫃顯示該社區本週全部 '+entry.transactions.length+' 筆成交，總目錄有 '+matched+' 筆符合目前篩選。';}
  if(scroll)state.detail.scrollIntoView({block:'start',behavior:'instant'});
  state.detail.querySelector('.directory-back').focus({preventScroll:true});
@@ -70,7 +70,7 @@ function mount(panel,week){
  const store=document.createElement('div');store.className='directory-detail-store';store.hidden=true;
  const modules=new Map([...panel.querySelectorAll('.community-module')].map(e=>[e.dataset.communityKey,e]));
  const groups=new Map(),inventories=new Map(week.community_inventories.map(c=>[c.community_key,c]));
- week.transactions.forEach(t=>{const community=t.community_key&&modules.has(t.community_key),key=community?t.community_key:t.transaction_id;if(!groups.has(key))groups.set(key,{key,name:community?(t.community_name||t.title):t.title,transactions:[],inventory:community?inventories.get(t.community_key):null,node:community?modules.get(t.community_key):rows.get(t.transaction_id)});groups.get(key).transactions.push(t);});
+ week.transactions.forEach(t=>{const community=t.community_key&&modules.has(t.community_key),key=community?t.community_key:t.transaction_id;if(!groups.has(key))groups.set(key,{key,name:community?(inventories.get(key)?.community_name||t.community_name||t.title):t.title,transactions:[],inventory:community?inventories.get(t.community_key):null,node:community?modules.get(t.community_key):rows.get(t.transaction_id)});groups.get(key).transactions.push(t);});
  const entries=[...groups.values()];entries.forEach(e=>store.appendChild(e.node));
  const controls=panel.querySelector('.search-controls'),oldFilters=panel.querySelector('.filters');
  const classifications=panel.querySelector('.summary');
